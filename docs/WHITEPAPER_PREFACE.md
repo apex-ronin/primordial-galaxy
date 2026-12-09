@@ -27,4 +27,4 @@ This whitepaper documents the GTG-1002 framework — a procurement intelligence 
 The difference between a vendor who cites a stale snapshot and one whose Antibody clauses track the mandate stack in real time — proposed rules flagged as proposed, final rules flagged as final — is the difference between incumbency and liability.
 
 **Jay Nelson**
-*Apex Ronin LLC (Arizona)*
+*Apex Ronin*
