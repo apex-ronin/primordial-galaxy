@@ -143,7 +143,7 @@ Scott Nelson engagement permanently closed — building on merit, own timeline.
 | antibody_agent.py built | 183aec2 | Corpus retrieval, drafting (was Vertex; now direct Anthropic API cascade), specificity scoring (≥75 gate), economic calibration |
 | Legal corpus seeded | a1f740a | Originally 32 clauses; expanded to 104 (25 FAR + 8 CA + CMMC/cyber/data-rights/GSAR domains) |
 | Grant Hunter (Item 18) | 183aec2 | 4-source pipeline: grants.gov + sbir.gov + browser portals + seeds |
-| GTG-1002 whitepaper preface | 183aec2 | directives/WHITEPAPER_PREFACE.md |
+| Counterclause whitepaper preface | 183aec2 | directives/WHITEPAPER_PREFACE.md |
 | OMB policy reference | 726440d | directives/OMB_AI_POLICY_REFERENCE.md — M-25-21/M-25-22 |
 | SAM.gov API key rotated + live | — | Verified live 2026-04-14 |
 | peer_review_package/ gitignored | 7741d6b | Contained exposed SAM API key — never committed |
@@ -288,10 +288,10 @@ Scott Nelson engagement permanently closed — building on merit, own timeline.
 | Session | Date | Key Actions | Commit |
 |---|---|---|---|
 | v1-v6 | 2026-02-05 to 2026-03-03 | Initial build, Hetzner deployment, Vertex migration v1 | various |
-| v7 | 2026-03-23 | GTG-1002 realignment, Oracle hunter deployed | 1584b28 |
+| v7 | 2026-03-23 | Counterclause realignment, Oracle hunter deployed | 1584b28 |
 | v8 | 2026-03-31 | Grant Hunter rebuilt, R.O.N.I.N. integration mapped | 6c5b948 |
 | v9 | 2026-04-01 | Planning meeting, B-1/B-2/B-3 fixed, antibody_agent built, corpus live | 2a970a2 |
-| v10 | 2026-04-01 | Vertex migration complete, GTG-1002 preface, all decisions locked | 183aec2 |
+| v10 | 2026-04-01 | Vertex migration complete, Counterclause preface, all decisions locked | 183aec2 |
 | v11 | 2026-04-03-04 | Full audit, git cleanup, OMB doc recovered, roadmap system established | 7741d6b |
 | handoff sprint | 2026-05-14 | Corpus 33→104, drafter→Claude Sonnet, corpus ingested, item6 complete, handoff package | 1d7816b |
 | v12 | 2026-06-03 | TTSI_SPEC_v2 reviewed + killed; disclosure_template.py built; full roadmap audit + sync | — |
