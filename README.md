@@ -7,7 +7,7 @@
 [![License](https://img.shields.io/badge/license-PolyForm%20Shield%201.0-blue)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.12-blue)](https://www.python.org/)
 [![Audit](https://img.shields.io/badge/audit-3--round%20PASS--CLEAN-brightgreen)]()
-[![Status](https://img.shields.io/badge/status-production--ready-brightgreen)]()
+[![Status](https://img.shields.io/badge/status-pre--release-lightgrey)]()
 [![Sovereign](https://img.shields.io/badge/infra-sovereign--local-orange)]()
 [![Air Gap](https://img.shields.io/badge/deployment-air--gap%20ready-orange)]()
 [![GovTech](https://img.shields.io/badge/domain-GovTech%20%7C%20Defense-darkblue)]()
@@ -16,13 +16,13 @@
 
 ## What This Is
 
-GovTech Hunter is a production-grade, multi-stage AI pipeline that monitors U.S. government and California district procurement streams, scores each opportunity for fit and win probability, runs an adversarial red team simulation against every high-value target, and drafts legally-grounded contract defense clauses — anchored to a local FAR/DFARS/CMMC legal corpus with semantic FAISS retrieval.
+GovTech Hunter is a pre-release, multi-stage AI pipeline built to monitor U.S. government and California district procurement streams, score each opportunity for fit and win probability, run an adversarial red team simulation against every high-value target, and draft legally-grounded contract defense clauses — anchored to a local FAR/DFARS/CMMC legal corpus with semantic FAISS retrieval.
 
 > **Open-core:** the public repository ships the full pipeline plus a **runnable sample corpus**. The complete curated clause set, the validated "antibody" clause library, and the fraud→shield linkage are a **private, commercial layer** — see [License](#license).
 
-It runs unattended at 07:00 daily. It records every run to a local SQLite Observatory. It exposes a live FastAPI dashboard. It does not require cloud infrastructure.
+Scheduled runs are paused by decision as of 2026-10-12. When running, it records every run to a local SQLite Observatory and exposes a FastAPI dashboard. It does not require cloud infrastructure.
 
-**This is not a scraping tool. This is not a POC.** This is 16 sessions of production engineering across 4+ months — v0.6, validated by a three-round AI audit (PASS-CLEAN, zero open findings of MEDIUM or higher severity).
+**Status: pre-release.** The antibody clause drafter has not yet passed its proof-of-concept gate. v0.6 went through a three-round AI code audit in June 2026 (PASS-CLEAN, zero open findings of MEDIUM or higher severity).
 
 ---
 
@@ -193,7 +193,7 @@ Built in v16 (2026-06-16). Verified auto-recording unattended.
 | Local LM Studio | Configurable — env-driven model selection |
 | Legal Corpus (FAISS) | ON DISK — local sovereign (sample public / full set private) |
 | Observatory (SQLite) | LIVE — data/primordial.db, auto-recording |
-| GovTechHunterDaily | SCHEDULED — 07:00 Windows Task Scheduler |
+| GovTechHunterDaily | PAUSED — scheduled runs on hold by decision since 2026-10-12 |
 
 **Sovereign-local stack.** No cloud dependency in the current architecture. Cloud infrastructure will be rebuilt when a FedRAMP customer, volume threshold, or collaborator trigger is met.
 
@@ -241,8 +241,8 @@ Task Scheduling:   Windows Task Scheduler (GovTechHunterDaily)
 ## Getting Started
 
 ```bash
-git clone https://github.com/apex-ronin/primordial-galaxy.git
-cd primordial-galaxy
+git clone https://github.com/apex-ronin/counterclause.git
+cd counterclause
 pip install -r requirements.txt
 cp .env.example .env
 # Fill in: ANTHROPIC_API_KEY, VENICE_API_KEY, SAM_API_KEY
@@ -273,7 +273,7 @@ The commit history is the methodology section. The audit rounds are the results.
 Co-authored-by: Claude (Anthropic) <noreply@anthropic.com>
 ```
 
-A companion whitepaper on this human-AI co-architecture model is in development. The thesis: AI as genuine co-architect — not autocomplete — producing GovTech-audited, production-grade infrastructure. Documented in commits, verifiable in audit trails, live in production.
+A companion whitepaper on this human-AI co-architecture model is in development. The thesis: AI as genuine co-architect — not autocomplete — producing audited infrastructure. Documented in commits, verifiable in audit trails, live in production.
 
 ---
 
@@ -328,4 +328,4 @@ Whitepaper: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ---
 
-*Built to the standard government infrastructure demands: production-only, three-round audited, sovereign-local, no shortcuts.*
+*Built toward the standard government infrastructure demands: three-round audited, sovereign-local, no shortcuts.*
