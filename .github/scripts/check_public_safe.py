@@ -5,7 +5,7 @@ Fails if the checked-out tree contains any path that belongs to the
 private commercial layer (Heartland/entity_procurement, the validated
 antibody library, etc). Run by
 .github/workflows/public-safe-guard.yml on every PR/push targeting
-main, but only inside apex-ronin/primordial-galaxy (see that
+main, but only inside apex-ronin/counterclause (see that
 workflow's `if:` condition) — the jsnnlsn-prog private mirror is
 exempt and keeps carrying the full commercial layer.
 

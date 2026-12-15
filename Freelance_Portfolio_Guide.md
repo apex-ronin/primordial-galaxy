@@ -18,13 +18,13 @@ This guide provides copy-paste ready content for your **Upwork, Freelancer, and 
 
 I build high-stakes, agentic AI systems that don't just process data—they defend it.
 
-My recent work, **GovTech Hunter**, is a production-grade autonomous system designed to secure government procurement pipelines. I specialize in the "Active Defense" philosophy: assuming compromise and building resilient, self-healing systems that out-evolve the threat.
+My recent work, **GovTech Hunter**, is a pre-release autonomous system designed to secure government procurement pipelines. I specialize in the "Active Defense" philosophy: assuming compromise and building resilient, self-healing systems that out-evolve the threat.
 
 **What I bring to your project:**
 
 * **Agentic Architecture:** Expert in 3-Layer (Directive, Orchestration, Execution) system design.
 * **Adversarial AI:** Proven track record in Red Team simulations and threat modeling for LLM applications.
-* **Advanced Data Acquisition:** Expert at bypassing complex anti-bot measures (Cloudflare, SPA architectures) using Playwright and network reverse-engineering.
+* **Advanced Data Acquisition:** Experienced with JavaScript-heavy and single-page-app government portals, using Playwright and documented public APIs.
 * **Self-Healing Systems:** Implementing watchdog timers, heartbeat monitors, and adaptive execution loops to ensure 99.9% uptime for AI agents.
 
 **Core Tech Stack:**

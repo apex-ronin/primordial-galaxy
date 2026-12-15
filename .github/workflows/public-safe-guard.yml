@@ -8,7 +8,7 @@ name: Public-safe guard
 # the full corpus/Heartland code with no interference.
 #
 # This check only matters if direct pushes to main are disabled on
-# apex-ronin/primordial-galaxy (Settings > Branches > main > require a pull
+# apex-ronin/counterclause (Settings > Branches > main > require a pull
 # request before merging, require this check to pass, no bypass for admins).
 # Without that, this workflow reports failures but can't stop a push.
 
@@ -20,7 +20,7 @@ on:
 
 jobs:
   check-public-safe:
-    if: github.repository == 'apex-ronin/primordial-galaxy'
+    if: github.repository == 'apex-ronin/counterclause'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

@@ -19,6 +19,9 @@ on:
 
 jobs:
   scan:
+    # No-op outside the private ops mirror (see header). Added 2026-12-15
+    # when this file was found on the public branch.
+    if: github.repository == 'jsnnlsn-prog/primordial-galaxy'
     runs-on: ubuntu-latest
     timeout-minutes: 30
 

@@ -1,6 +1,6 @@
 # THE STALE-BY-DEFAULT PARADIGM
 
-## Preface to the GTG-1002 Strategic Assessment — September 2026
+## Preface to the Counterclause Strategic Assessment — September 2026
 
 The policy window that opened in January 2025 has closed. EO 14179 launched. OMB issued M-25-21 and M-25-22 in April 2025. Chief AI Officers were appointed. Governance boards convened. Agency-wide AI strategies were published and submitted. Federal agencies are actively procuring against that stack today.
 
@@ -16,15 +16,15 @@ GSAR 552.239-7001 — the "Basic Safeguarding of Data within Large Language Mode
 
 ## The Apex Ronin Advantage
 
-Apex Ronin was built for exactly this rate of change. Our GTG-1002 pipeline doesn't snapshot compliance posture — it continuously simulates threats against *today's* regulatory stack, proposed and final alike, and labels each accordingly. Every opportunity scored, every threat generated, every Antibody clause drafted is structured against the current mandate set: M-25-21 high-impact AI requirements, M-25-22 data rights and portability terms, the pending GSAR sovereign-AI clause, and the March 2026 DEI-neutrality requirement.
+Apex Ronin was built for exactly this rate of change. Our Counterclause pipeline doesn't snapshot compliance posture — it continuously simulates threats against *today's* regulatory stack, proposed and final alike, and labels each accordingly. Every opportunity scored, every threat generated, every Antibody clause drafted is structured against the current mandate set: M-25-21 high-impact AI requirements, M-25-22 data rights and portability terms, the pending GSAR sovereign-AI clause, and the March 2026 DEI-neutrality requirement.
 
 When a mandate moves — proposed to final, or final to revised — our pipeline reflects the change the same day. Our clients don't have to track the Federal Register themselves to know where they stand.
 
-## GTG-1002: A New Standard
+## Counterclause: A New Standard
 
-This whitepaper documents the GTG-1002 framework — a procurement intelligence pipeline engineered for the emerging "American AI" regulatory era, built ahead of finalization rather than in reaction to it. The pipeline runs local-primary: inference happens on-premises, with cloud APIs invoked only as an explicit, logged fallback under defined triggers (a FedRAMP-scoped customer requirement, volume beyond on-prem capacity, or an active collaborator need) — not as a default path for ordinary runs. By structuring every analytical output against the live Federal mandate stack, with each mandate's actual legal status stated plainly, we provide a compliance posture that isn't just defensible, it's current, sovereign by architecture rather than by cloud-vendor attestation, and honestly labeled.
+This whitepaper documents the Counterclause framework — a procurement intelligence pipeline engineered for the emerging "American AI" regulatory era, built ahead of finalization rather than in reaction to it. The pipeline runs local-primary: inference happens on-premises, with cloud APIs invoked only as an explicit, logged fallback under defined triggers (a FedRAMP-scoped customer requirement, volume beyond on-prem capacity, or an active collaborator need) — not as a default path for ordinary runs. By structuring every analytical output against the live Federal mandate stack, with each mandate's actual legal status stated plainly, we provide a compliance posture that isn't just defensible, it's current, sovereign by architecture rather than by cloud-vendor attestation, and honestly labeled.
 
 The difference between a vendor who cites a stale snapshot and one whose Antibody clauses track the mandate stack in real time — proposed rules flagged as proposed, final rules flagged as final — is the difference between incumbency and liability.
 
 **Jay Nelson**
-*Apex Ronin LLC (Arizona)*
+*Apex Ronin*
