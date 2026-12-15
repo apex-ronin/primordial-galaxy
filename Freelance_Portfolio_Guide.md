@@ -18,7 +18,7 @@ This guide provides copy-paste ready content for your **Upwork, Freelancer, and 
 
 I build high-stakes, agentic AI systems that don't just process data—they defend it.
 
-My recent work, **GovTech Hunter**, is a production-grade autonomous system designed to secure government procurement pipelines. I specialize in the "Active Defense" philosophy: assuming compromise and building resilient, self-healing systems that out-evolve the threat.
+My recent work, **GovTech Hunter**, is a pre-release autonomous system designed to secure government procurement pipelines. I specialize in the "Active Defense" philosophy: assuming compromise and building resilient, self-healing systems that out-evolve the threat.
 
 **What I bring to your project:**
 

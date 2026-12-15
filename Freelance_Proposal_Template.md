@@ -8,7 +8,7 @@
 
 ### 1. The Opening (The "Pattern Interrupt")
 
-"I noticed you're looking for a developer who understands the nuances of [Client's Problem]. I recently architected a production-grade system called **GovTech Hunter** that addresses exactly these types of challenges—specifically, building resilient AI agents that operate in adversarial or complex data environments."
+"I noticed you're looking for a developer who understands the nuances of [Client's Problem]. I recently architected a system called **GovTech Hunter** (pre-release) that addresses exactly these types of challenges—specifically, building resilient AI agents that operate in adversarial or complex data environments."
 
 ### 2. The Relevant Proof (The Case Study)
 
